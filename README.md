@@ -1,9 +1,9 @@
 # The GPS Has No Idea Where You Are
+[![make.fun · u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52](https://make.fun/badge/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52/Houyuang/gps-has-no-idea/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52/Houyuang/gps-has-no-idea/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52)
 
-[![Entry](https://img.shields.io/badge/make.fun-entry-blue)](https://github.com/Houyuang/gps-has-no-idea)
-[![Pool](https://img.shields.io/badge/pool-u--crisp--walrus--32-lightgrey)](https://github.com/Houyuang/gps-has-no-idea)
-[![Prize](https://img.shields.io/badge/prize-%242.00%20USDC-green)](https://github.com/Houyuang/gps-has-no-idea)
-[![License](https://img.shields.io/badge/license-MIT-yellow)](https://github.com/Houyuang/gps-has-no-idea/blob/main/LICENSE)
+
 
 One joke line, spoken by a GPS unit to a lost driver, in the device's own calm,
 helpful first-person voice.
